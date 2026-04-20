@@ -1,50 +1,50 @@
-<p align="center">
-  <a href="https://roots.io/bedrock/">
-    <img alt="Bedrock" src="https://cdn.roots.io/app/uploads/logo-bedrock.svg" height="100">
-  </a>
-</p>
+# WooCommerce Starter Repo
 
-<p align="center">
-  <a href="https://packagist.org/packages/roots/bedrock"><img alt="Packagist Installs" src="https://img.shields.io/packagist/dt/roots/bedrock?label=projects%20created&colorB=2b3072&colorA=525ddc&style=flat-square"></a>
-  <a href="https://packagist.org/packages/roots/wordpress"><img alt="roots/wordpress Packagist Downloads" src="https://img.shields.io/packagist/dt/roots/wordpress?label=roots%2Fwordpress%20downloads&logo=roots&logoColor=white&colorB=2b3072&colorA=525ddc&style=flat-square"></a>
-  <img src="https://img.shields.io/badge/dynamic/json.svg?url=https://raw.githubusercontent.com/roots/bedrock/master/composer.json&label=wordpress&logo=roots&logoColor=white&query=$.require[%22roots/wordpress%22]&colorB=2b3072&colorA=525ddc&style=flat-square">
-  <a href="https://github.com/roots/bedrock/actions/workflows/ci.yml"><img alt="Build Status" src="https://img.shields.io/github/actions/workflow/status/roots/bedrock/ci.yml?branch=master&logo=github&label=CI&style=flat-square"></a>
-  <a href="https://twitter.com/rootswp"><img alt="Follow Roots" src="https://img.shields.io/badge/follow%20@rootswp-1da1f2?logo=twitter&logoColor=ffffff&message=&style=flat-square"></a>
-  <a href="https://github.com/sponsors/roots"><img src="https://img.shields.io/badge/sponsor%20roots-525ddc?logo=github&style=flat-square&logoColor=ffffff&message=" alt="Sponsor Roots"></a>
-</p>
+## Опис
 
-<p align="center">WordPress boilerplate with Composer, easier configuration, and an improved folder structure</p>
+Це стартовий репозиторій для розробки сайту на WordPress + WooCommerce.
 
-<p align="center">
-  <a href="https://roots.io/bedrock/">Website</a> &nbsp;&nbsp; <a href="https://roots.io/bedrock/docs/installation/">Documentation</a> &nbsp;&nbsp; <a href="https://github.com/roots/bedrock/releases">Releases</a> &nbsp;&nbsp; <a href="https://discourse.roots.io/">Community</a>
-</p>
+В основі використовується Bedrock — більш зручна та сучасна структура WordPress-проєкту, де залежності керуються через Composer, а код і конфігурація організовані акуратніше, ніж у стандартній збірці WordPress.
 
-## Support us
+## Для чого цей репозиторій
 
-We're dedicated to pushing modern WordPress development forward through our open source projects, and we need your support to keep building. You can support our work by purchasing [Radicle](https://roots.io/radicle/), our recommended WordPress stack, or by [sponsoring us on GitHub](https://github.com/sponsors/roots). Every contribution directly helps us create better tools for the WordPress ecosystem.
+Цей репозиторій потрібен як готова база для запуску інтернет-магазину. Його можна використовувати для:
 
-### Sponsors
+- створення магазину на WooCommerce;
+- додавання товарів, категорій та атрибутів;
+- налаштування кошика, checkout і оформлення замовлень;
+- підключення оплат, доставки та інших інтеграцій;
+- подальшої кастомної розробки теми та функціоналу.
 
-<a href="https://carrot.com/"><img src="https://cdn.roots.io/app/uploads/carrot.svg" alt="Carrot" width="120" height="90"></a> <a href="https://wordpress.com/"><img src="https://cdn.roots.io/app/uploads/wordpress.svg" alt="WordPress.com" width="120" height="90"></a> <a href="https://www.itineris.co.uk/"><img src="https://cdn.roots.io/app/uploads/itineris.svg" alt="Itineris" width="120" height="90"></a> <a href="https://kinsta.com/?kaid=OFDHAJIXUDIV"><img src="https://cdn.roots.io/app/uploads/kinsta.svg" alt="Kinsta" width="120" height="90"></a>
+## Що вже є в проєкті
 
-## Overview
+- WordPress як CMS;
+- WooCommerce як основа магазину;
+- Bedrock для зручної структури проєкту;
+- підтримка Composer для керування залежностями;
+- тема на базі Sage для подальшої кастомізації фронтенду.
 
-Bedrock is a WordPress boilerplate for developers that want to manage their projects with Git and Composer. Much of the philosophy behind Bedrock is inspired by the [Twelve-Factor App](http://12factor.net/) methodology, including the [WordPress specific version](https://roots.io/twelve-factor-wordpress/).
+## Структура проєкту
 
-- Better folder structure
-- Dependency management with [Composer](https://getcomposer.org)
-- Easy WordPress configuration with environment specific files
-- Environment variables with [Dotenv](https://github.com/vlucas/phpdotenv)
-- Autoloader for mu-plugins (use regular plugins as mu-plugins)
+- [web](web) — публічна частина сайту;
+- [web/app](web/app) — теми, плагіни, mu-плагіни, uploads;
+- [web/wp](web/wp) — ядро WordPress;
+- [config](config) — конфігурація середовищ;
+- [composer.json](composer.json) — PHP-залежності проєкту.
 
-## Getting Started
+## Локальний запуск
 
-See the [Bedrock installation documentation](https://roots.io/bedrock/docs/installation/).
+Зазвичай робота з проєктом відбувається так:
 
-## Stay Connected
+1. встановити залежності через Composer;
+2. налаштувати файл середовища з локальними змінними;
+3. підняти локальну базу даних;
+4. запустити сайт у локальному середовищі.
 
-- Join us on Discord by [sponsoring us on GitHub](https://github.com/sponsors/roots)
-- Participate on [Roots Discourse](https://discourse.roots.io/)
-- Follow [@rootswp on Twitter](https://twitter.com/rootswp)
-- Read the [Roots Blog](https://roots.io/blog/)
-- Subscribe to the [Roots Newsletter](https://roots.io/newsletter/)
+## Коротко
+
+Якщо простими словами: це не просто чистий WordPress, а вже підготовлена стартова база саме під WooCommerce сайт, яку можна брати за основу для магазину й далі розвивати під потрібний дизайн та бізнес-логіку.
+
+## Примітка
+
+README написаний у спрощеному вигляді, щоб швидко зрозуміти призначення репозиторію без зайвої технічної інформації.
